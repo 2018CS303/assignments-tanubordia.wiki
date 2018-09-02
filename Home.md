@@ -24,7 +24,7 @@
 1. You can get the public IP of your localhost:8080 (where jenkins is running) using ngrok.
 2. Go to ngrok's official site and follow the instructions to install ngrok.
 3. Run ./ngrok http 8080 (to map 8080 which is the jenkins port to a public IP). You will get a public IP of the form http://<SOMETHING>.ngrok.io, use this in the webhook.
-*### Setting up webhook in the Github repository.
+* **Setting up webhook in the Github repository.**
 1. Navigate to Settings in your Github repository.
 2. Go to Webhooks -> Add webhook.
 3. Enter http://<public-ip or URL>/github-webhook/ in Payload URL.
